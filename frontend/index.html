@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>storyTime</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="stage">
+    <header class="masthead">
+      <h1>storyTime</h1>
+      <p class="tagline">a calm little story before sleep</p>
+      <span class="mode-badge" id="modeBadge">connecting</span>
+    </header>
+
+    <section class="composer" id="composer">
+      <label class="field-label" for="request">What should tonight's story be about?</label>
+      <input
+        id="request"
+        class="request-input"
+        type="text"
+        autocomplete="off"
+        placeholder="example: a sleepy little dragon who loves to paint"
+      />
+
+      <div class="length-row" role="group" aria-label="Story length">
+        <button class="length-pill" data-length="short" type="button">Short</button>
+        <button class="length-pill is-active" data-length="medium" type="button">Medium</button>
+        <button class="length-pill" data-length="long" type="button">Long</button>
+      </div>
+
+      <button class="tell-button" id="tellButton" type="button">Tell me a story</button>
+    </section>
+
+    <section class="loading" id="loading" hidden>
+      <div class="dreaming">
+        <span></span><span></span><span></span>
+      </div>
+      <p>Dreaming up your story</p>
+    </section>
+
+    <section class="result" id="result" hidden></section>
+  </main>
+
+  <footer class="page-footer">
+    <span>A small demo of planning, generation, judging, and revision.</span>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
